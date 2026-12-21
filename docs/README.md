@@ -1,9 +1,10 @@
 # Rebel Bloom Studio 文档中心
 
-第一次接手，先看 [工作区目录与素材管理](workspace-layout.md)，再看 [当前任务与交接](handoff.md)。开始修改前核对 [协作约定](../AGENTS.md)。仅能读取 GitHub 的 Agent 也可以从这里开始。
+首次加入请使用 [统一启动 Prompt](agent-onboarding.md)。日常接班先看 [工作区目录与素材管理](workspace-layout.md) 和 [当前任务与交接](handoff.md)。开始修改前核对 [协作约定](../AGENTS.md)。
 
 | 想确认什么 | 去哪里查 |
 | --- | --- |
+| 邀请其他 Agent，首次只读熟悉项目 | [启动 Prompt 与更新办法](agent-onboarding.md) |
 | 我打开的是开发机、镜像还是素材库，文件该写到哪里 | [工作区规范](workspace-layout.md) |
 | 上次停在哪一版，哪些决定要保留，谁接下一步 | [当前交接单](handoff.md) |
 | 怎样登记和移交并行任务 | [交接模板](handoff-template.md) |
