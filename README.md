@@ -1,5 +1,7 @@
 # Rebel Bloom Studio · 叛逆花工作室
 
+**项目文档统一从根目录的 [docs/README.md](docs/README.md) 查阅。** 以后在 `docs/` 查看 [目录分工](docs/workspace-layout.md)、[当前任务](docs/handoff.md)、[交接模板](docs/handoff-template.md) 和 [每日进度](docs/progress/README.md)。本机 `rebel-bloom-studio` 是开发仓镜像，同级 `small-video` 存放影视素材。
+
 《技术群小剧场》的开发仓库。先看 [协作约定](AGENTS.md)、[角色设定](characters/README.md) 和 [进度](docs/progress/README.md)。
 
 | 作品 | 协作入口 | 当前审片基准 |

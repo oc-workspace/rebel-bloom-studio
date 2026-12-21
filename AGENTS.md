@@ -1,5 +1,7 @@
 # Rebel Bloom Studio 协作约定
 
+**接手先读根目录的 [docs/README.md](docs/README.md)。** 项目规范、交接和进度统一在 `docs/` 查询。先按 [工作区规范](docs/workspace-layout.md) 区分开发机、本机镜像 `rebel-bloom-studio` 与同级素材库 `small-video`，再核对 [当前交接单](docs/handoff.md)。交班用 [模板](docs/handoff-template.md)，由整合者更新共享状态。新增长期文档时同步登记文档首页。
+
 先读 [项目索引](README.md)、[角色库](characters/README.md) 和 [当天进度](docs/progress/README.md)。按集号和版本交接。保留旧稿，新版本另存。CH001 兔子弟用 V3，CH002 国宝级叛逆花用 V2，新增角色从 CH003 起。
 
 ## 分工与交接
