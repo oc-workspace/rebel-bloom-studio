@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speak,Arial,69,&H00FFFFFF,&H00FFFFFF,&H000F0905,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:04.30,Speak,,0,0,0,,{\pos(540,196)\fs66\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600\fad(75,45)}2023 年  ·  兔子弟的手写版
+Dialogue: 1,0:00:00.00,0:00:04.30,Speak,,0,0,0,,{\pos(540,284)\fs46\bord0\shad0\1c&HFFFFFF&\fad(75,45)}2023   /   BUNNY’S HAND-CODED VERSION
+Dialogue: 0,0:00:00.00,0:00:04.30,Speak,,0,0,0,,{\an7\pos(467,345)\p1\bord0\shad0\1c&H7CD1FF&}m 0 0 l 146 0 146 5 0 5
+Dialogue: 1,0:00:00.00,0:00:04.30,Speak,,0,0,0,,{\pos(540,1248)\fs47\bord0\shad0\1c&HFFD696&}HTML  +  CSS  +  JavaScript
+Dialogue: 1,0:00:00.00,0:00:04.30,Speak,,0,0,0,,{\pos(540,1390)\fs62\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}他想一比一复刻《植物大战僵尸》
+Dialogue: 1,0:00:00.00,0:00:04.30,Speak,,0,0,0,,{\pos(540,1505)\fs51\bord0\shad0\1c&HACE4FF&}He wanted to recreate Plants vs. Zombies\Ndown to the last detail.
+Dialogue: 1,0:00:04.30,0:00:15.10,Speak,,0,0,0,,{\pos(540,79)\fs50\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600}2026 年 9 月  ·  兔子弟在群里聊起旧作
+Dialogue: 1,0:00:04.30,0:00:15.10,Speak,,0,0,0,,{\pos(540,139)\fs34\bord0\shad0\1c&HFFFFFF&}SEP 2026    /    BUNNY LOOKS BACK IN THE SSH CHAT
+Dialogue: 1,0:00:04.30,0:00:08.13,Speak,,0,0,0,,{\pos(550,683)\fs39\bord0\shad0\1c&H425511&}I coded this by hand back then.\NIt never moved quite like the original.
+Dialogue: 1,0:00:08.13,0:00:12.46,Speak,,0,0,0,,{\pos(550,730)\fs39\bord0\shad0\1c&H425511&}I nested divs several layers deep\Nand animated them by hand.
+Dialogue: 1,0:00:12.46,0:00:15.10,Speak,,0,0,0,,{\pos(550,638)\fs39\bord0\shad0\1c&H425511&}That’s as far as I got.\NI lost all the code.
+Dialogue: 1,0:00:15.10,0:00:18.00,Speak,,0,0,0,,{\pos(540,196)\fs66\bord0\shad0\1c&HC2ED79&\fnHeiti SC\b600\fad(75,45)}三年后  ·  2026 年 12 月
+Dialogue: 1,0:00:15.10,0:00:18.00,Speak,,0,0,0,,{\pos(540,284)\fs46\bord0\shad0\1c&HFFFFFF&\fad(75,45)}THREE YEARS LATER   /   DEC 2026
+Dialogue: 0,0:00:15.10,0:00:18.00,Speak,,0,0,0,,{\an7\pos(467,345)\p1\bord0\shad0\1c&HC2ED79&}m 0 0 l 146 0 146 5 0 5
+Dialogue: 1,0:00:15.10,0:00:18.00,Speak,,0,0,0,,{\pos(540,1360)\fs60\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}同一款游戏，这次他让 AI 试了试。
+Dialogue: 1,0:00:15.10,0:00:18.00,Speak,,0,0,0,,{\pos(540,1455)\fs49\bord0\shad0\1c&HACE4FF&}Same game. This time, he asked AI to try.

@@ -1,0 +1,114 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speak,Arial,69,&H00FFFFFF,&H00FFFFFF,&H000F0905,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:07.18,0:00:08.16,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}小王
+Dialogue: 1,0:00:07.18,0:00:08.16,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Wang.
+Dialogue: 1,0:00:08.22,0:00:10.34,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我在你旁边站了半小时了
+Dialogue: 1,0:00:08.22,0:00:10.34,Speak,,0,0,0,,{\pos(520,1487)\fs56\bord4\shad2\1c&HACE4FF&}I've been here for half an hour.
+Dialogue: 1,0:00:10.42,0:00:12.28,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}你怎么还不开始敲代码呀？
+Dialogue: 1,0:00:10.42,0:00:12.28,Speak,,0,0,0,,{\pos(520,1487)\fs56\bord4\shad2\1c&HACE4FF&}Why haven't you started coding?
+Dialogue: 1,0:00:12.57,0:00:14.35,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我一直在敲啊
+Dialogue: 1,0:00:12.57,0:00:14.35,Speak,,0,0,0,,{\pos(520,1487)\fs56\bord4\shad2\1c&HACE4FF&}I've been typing the whole time.
+Dialogue: 1,0:00:15.25,0:00:16.95,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}刷脸系统崩了！
+Dialogue: 1,0:00:15.25,0:00:16.95,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Face recognition is down!
+Dialogue: 1,0:00:17.00,0:00:18.28,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我们一千多人，
+Dialogue: 1,0:00:17.00,0:00:18.28,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Over a thousand of us
+Dialogue: 1,0:00:18.28,0:00:19.98,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}全堵在公司门口了！
+Dialogue: 1,0:00:18.28,0:00:19.98,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}are locked out of the office!
+Dialogue: 1,0:00:20.00,0:00:21.54,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}研发部，集合！
+Dialogue: 1,0:00:20.00,0:00:21.54,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Engineering, gather round!
+Dialogue: 1,0:00:21.58,0:00:23.50,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}谁还会手写代码？
+Dialogue: 1,0:00:21.58,0:00:23.50,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Who can still code by hand?
+Dialogue: 1,0:00:24.31,0:00:25.93,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我会写提示词。
+Dialogue: 1,0:00:24.31,0:00:25.93,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}I can write prompts.
+Dialogue: 1,0:00:26.00,0:00:27.02,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}电话别挂。
+Dialogue: 1,0:00:26.00,0:00:27.02,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Stay on the line.
+Dialogue: 1,0:00:27.02,0:00:29.00,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}让她把工牌拿出来。
+Dialogue: 1,0:00:27.02,0:00:29.00,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Tell her to get her ID badge.
+Dialogue: 1,0:00:42.15,0:00:44.00,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}老的工牌服务呢？
+Dialogue: 1,0:00:42.15,0:00:44.00,Speak,,0,0,0,,{\pos(520,1487)\fs56\bord4\shad2\1c&HACE4FF&}What about the old badge system?
+Dialogue: 1,0:00:44.03,0:00:44.97,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}还在。
+Dialogue: 1,0:00:44.03,0:00:44.97,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Still there.
+Dialogue: 1,0:00:45.00,0:00:46.16,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}可上次改版
+Dialogue: 1,0:00:45.00,0:00:46.16,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}But in the last update,
+Dialogue: 1,0:00:46.16,0:00:47.47,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}把刷卡入口删了。
+Dialogue: 1,0:00:46.16,0:00:47.47,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}we removed badge access.
+Dialogue: 1,0:00:47.68,0:00:49.29,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}那就给它写回来。
+Dialogue: 1,0:00:47.68,0:00:49.29,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Then I'll code it back in.
+Dialogue: 1,0:00:50.56,0:00:51.95,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}他在干什么？
+Dialogue: 1,0:00:50.56,0:00:51.95,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}What's he doing?
+Dialogue: 1,0:00:52.17,0:00:53.65,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}古法编程。
+Dialogue: 1,0:00:52.17,0:00:53.65,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}The ancient art of coding.
+Dialogue: 1,0:00:54.28,0:00:55.48,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}课本上有。
+Dialogue: 1,0:00:54.28,0:00:55.48,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}It's in the textbooks.
+Dialogue: 1,0:00:55.63,0:00:57.94,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}他一下 Tab 都没按！
+Dialogue: 1,0:00:55.63,0:00:57.94,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}He hasn't hit Tab once!
+Dialogue: 1,0:01:04.10,0:01:05.61,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}刷一下。
+Dialogue: 1,0:01:04.10,0:01:05.61,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Tap your badge.
+Dialogue: 1,0:01:06.30,0:01:07.93,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}进来了！
+Dialogue: 1,0:01:06.30,0:01:07.93,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}We're in!
+Dialogue: 1,0:01:08.20,0:01:10.91,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我原来的努力算什么
+Dialogue: 1,0:01:08.20,0:01:10.91,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}What was all my hard work for?
+Dialogue: 1,0:01:15.00,0:01:16.08,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}兔子弟。
+Dialogue: 1,0:01:15.00,0:01:16.08,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Bunny.
+Dialogue: 1,0:01:16.25,0:01:16.99,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}嗯？
+Dialogue: 1,0:01:16.25,0:01:16.99,Speak,,0,0,0,,{\pos(520,1487)\fs60\bord4\shad2\1c&HACE4FF&}Hm?
+Dialogue: 1,0:01:17.00,0:01:19.94,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}刚才那两行，往上翻一点。
+Dialogue: 1,0:01:17.00,0:01:19.94,Speak,,0,0,0,,{\pos(520,1487)\fs56\bord4\shad2\1c&HACE4FF&}Scroll back up to those two lines.
+Dialogue: 1,0:01:22.63,0:01:24.88,Speak,,0,0,0,,{\pos(520,1407)\fs73\bord5\shad2\1c&HFFFFFF&\fnHeiti SC\b600}分公司还没抄完。
+Dialogue: 1,0:01:22.63,0:01:24.88,Speak,,0,0,0,,{\pos(520,1487)\fs56\bord4\shad2\1c&HACE4FF&}The branch is still copying it down.
+Dialogue: 0,0:00:00.00,0:00:02.00,Speak,,0,0,0,,{\an7\pos(60,151)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 770 0 770 192 0 192
+Dialogue: 1,0:00:00.00,0:00:02.00,Speak,,0,0,0,,{\pos(445,208)\fs45\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600}2030 年 周一  上午九点 · 研发中心
+Dialogue: 1,0:00:00.00,0:00:02.00,Speak,,0,0,0,,{\pos(445,283)\fs43\bord0\shad0\1c&HFFFFFF&}MONDAY  2030    /    9 AM    /    R&D
+Dialogue: 0,0:00:02.00,0:00:04.50,Speak,,0,0,0,,{\an7\pos(0,192)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 1080 0 1080 300 0 300
+Dialogue: 1,0:00:02.00,0:00:04.50,Speak,,0,0,0,,{\pos(540,259)\fs47\bord0\shad0\1c&H7CD1FF&}GPT     /     09:00
+Dialogue: 1,0:00:02.00,0:00:04.50,Speak,,0,0,0,,{\pos(540,344)\fs58\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}当前模型已满载，请换个模型再试
+Dialogue: 1,0:00:02.00,0:00:04.50,Speak,,0,0,0,,{\pos(540,423)\fs50\bord0\shad0\1c&HFFD696&}Model at capacity. Try another model.
+Dialogue: 0,0:00:06.13,0:00:07.00,Speak,,0,0,0,,{\an7\pos(82,1524)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 916 0 916 153 0 153
+Dialogue: 1,0:00:06.13,0:00:07.00,Speak,,0,0,0,,{\pos(540,1568)\fs55\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}半小时后
+Dialogue: 1,0:00:06.13,0:00:07.00,Speak,,0,0,0,,{\pos(540,1630)\fs43\bord0\shad0\1c&H7CD1FF&}HALF AN HOUR LATER
+Dialogue: 0,0:00:15.00,0:00:17.00,Speak,,0,0,0,,{\an7\pos(60,230)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 960 0 960 172 0 172
+Dialogue: 1,0:00:15.00,0:00:17.00,Speak,,0,0,0,,{\pos(540,282)\fs54\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600}来电    客户 · 园区运营部
+Dialogue: 1,0:00:15.00,0:00:17.00,Speak,,0,0,0,,{\pos(540,352)\fs42\bord0\shad0\1c&HFFFFFF&}INCOMING CALL    /    CLIENT OPERATIONS
+Dialogue: 0,0:00:20.00,0:00:23.50,Speak,,0,0,0,,{\an7\pos(60,1010)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 960 0 960 276 0 276
+Dialogue: 1,0:00:20.00,0:00:23.50,Speak,,0,0,0,,{\pos(540,1056)\fs50\bord0\shad0\1c&H7C89FF&\fnHeiti SC\b600}核心系统 · 身份认证服务中断
+Dialogue: 1,0:00:20.00,0:00:23.50,Speak,,0,0,0,,{\pos(540,1114)\fs42\bord0\shad0\1c&HFFFFFF&}ACCESS CONTROL OFFLINE
+Dialogue: 1,0:00:20.00,0:00:23.50,Speak,,0,0,0,,{\pos(540,1184)\fs50\bord0\shad0\1c&H7C89FF&\fnHeiti SC\b600}GPT · 全球服务故障
+Dialogue: 1,0:00:20.00,0:00:23.50,Speak,,0,0,0,,{\pos(540,1240)\fs42\bord0\shad0\1c&HFFFFFF&}GPT OUTAGE WORLDWIDE
+Dialogue: 1,0:00:29.00,0:00:37.00,Speak,,0,0,0,,{\pos(540,98)\fs49\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600}四年前的 2026 年 12 月 17 日  在 ssh 群里
+Dialogue: 1,0:00:29.00,0:00:37.00,Speak,,0,0,0,,{\pos(540,155)\fs36\bord0\shad0\1c&HACE4FF&}4 YEARS EARLIER    /    DEC 17, 2026    /    SSH GROUP CHAT
+Dialogue: 1,0:00:29.00,0:00:37.00,Speak,,0,0,0,,{\pos(540,241)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}兔子弟在群里分享用 neon 复刻的pvz
+Dialogue: 1,0:00:29.00,0:00:37.00,Speak,,0,0,0,,{\pos(540,302)\fs46\bord0\shad0\1c&HFFD696&}Bunny remade Plants vs. Zombies with neon.
+Dialogue: 1,0:00:37.00,0:00:41.00,Speak,,0,0,0,,{\pos(540,256)\fs72\bord0\shad0\1c&HC2ED79&\fnHeiti SC\b600}国宝级叛逆花
+Dialogue: 1,0:00:37.00,0:00:41.00,Speak,,0,0,0,,{\pos(540,337)\fs48\bord0\shad0\1c&HC2ED79&}REBEL BLOOM
+Dialogue: 0,0:01:02.00,0:01:04.00,Speak,,0,0,0,,{\an7\pos(60,596)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 960 0 960 610 0 610
+Dialogue: 1,0:01:02.00,0:01:04.00,Speak,,0,0,0,,{\pos(540,646)\fs56\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}权限校验
+Dialogue: 1,0:01:02.00,0:01:04.00,Speak,,0,0,0,,{\pos(540,710)\fs42\bord0\shad0\1c&HFFD696&}BADGE VERIFICATION
+Dialogue: 1,0:01:02.10,0:01:04.00,Speak,,0,0,0,,{\pos(540,792)\fs53\bord0\shad0\1c&HC2ED79&\fnHeiti SC\b600}有效工牌   允许通行
+Dialogue: 1,0:01:02.10,0:01:04.00,Speak,,0,0,0,,{\pos(540,854)\fs48\bord0\shad0\1c&HFFFFFF&}Valid badge   /   Access granted
+Dialogue: 1,0:01:02.60,0:01:04.00,Speak,,0,0,0,,{\pos(540,936)\fs53\bord0\shad0\1c&H7C89FF&\fnHeiti SC\b600}失效工牌   拒绝通行
+Dialogue: 1,0:01:02.60,0:01:04.00,Speak,,0,0,0,,{\pos(540,998)\fs48\bord0\shad0\1c&HFFFFFF&}Invalid badge   /   Access denied
+Dialogue: 1,0:01:03.15,0:01:04.00,Speak,,0,0,0,,{\pos(540,1088)\fs53\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600}刷卡入口已上线
+Dialogue: 1,0:01:03.15,0:01:04.00,Speak,,0,0,0,,{\pos(540,1150)\fs48\bord0\shad0\1c&HFFFFFF&}Badge access restored
+Dialogue: 0,0:01:20.00,0:01:24.80,Speak,,0,0,0,,{\an7\pos(60,200)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 960 0 960 165 0 165
+Dialogue: 1,0:01:20.00,0:01:24.80,Speak,,0,0,0,,{\pos(540,250)\fs56\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600}内部直播    3,862 人在线
+Dialogue: 1,0:01:20.00,0:01:24.80,Speak,,0,0,0,,{\pos(540,321)\fs46\bord0\shad0\1c&HFFFFFF&}STAFF LIVE    /    3,862 VIEWERS
+Dialogue: 0,0:01:25.00,0:01:28.00,Speak,,0,0,0,,{\an7\pos(46,596)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 988 0 988 540 0 540
+Dialogue: 1,0:01:25.00,0:01:28.00,Speak,,0,0,0,,{\pos(540,706)\fs57\bord0\shad0\1c&HC2ED79&\fnHeiti SC\b600}国宝级叛逆花
+Dialogue: 1,0:01:25.00,0:01:28.00,Speak,,0,0,0,,{\pos(540,770)\fs44\bord0\shad0\1c&HC2ED79&}REBEL BLOOM
+Dialogue: 1,0:01:25.17,0:01:28.00,Speak,,0,0,0,,{\pos(540,910)\fs80\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}所以你的努力算什么？
+Dialogue: 1,0:01:25.17,0:01:28.00,Speak,,0,0,0,,{\pos(540,1017)\fs55\bord0\shad0\1c&HACE4FF&}So what was all your hard work for?
+Dialogue: 0,0:01:31.50,0:01:34.74,Speak,,0,0,0,,{\an7\pos(56,1170)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 968 0 968 408 0 408
+Dialogue: 1,0:01:31.50,0:01:34.70,Speak,,0,0,0,,{\pos(540,1237)\fs71\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600\fad(0,210)}算给下一代AI
+Dialogue: 1,0:01:31.50,0:01:34.70,Speak,,0,0,0,,{\pos(540,1314)\fs60\bord0\shad0\1c&HACE4FF&\fad(0,210)}You just taught
+Dialogue: 1,0:01:32.97,0:01:34.70,Speak,,0,0,0,,{\pos(540,1425)\fs71\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600\fad(0,210)}上了一节课。
+Dialogue: 1,0:01:32.97,0:01:34.70,Speak,,0,0,0,,{\pos(540,1502)\fs56\bord0\shad0\1c&HFFFFFF&\fad(0,210)}the next generation of AI a lesson.

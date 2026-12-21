@@ -1,0 +1,67 @@
+{
+  "picks": {
+    "0": "takes/j00.wav",
+    "3": "takes/j03.wav",
+    "5": "takes/n05.wav",
+    "7": "takes/j07.wav",
+    "9": "takes/o09.wav",
+    "11": "takes/j11.wav",
+    "12": "takes/n12.wav",
+    "13": "takes/j13.wav",
+    "14": "takes/j14.wav",
+    "15": "takes/j15.wav",
+    "16": "takes/j16.wav",
+    "17": "takes/m17.wav",
+    "18": "takes/j18.wav",
+    "19": "takes/j19.wav",
+    "20": "takes/n20.wav",
+    "21": "takes/j21.wav",
+    "22": "takes/n22.wav",
+    "23": "takes/j23.wav",
+    "24": "takes/j24.wav",
+    "25": "takes/j25.wav",
+    "26": "takes/j26.wav",
+    "27": "takes/j27.wav",
+    "31": "takes/j31.wav",
+    "32": "takes/j32.wav",
+    "34": "takes/j34.wav",
+    "35": "takes/j35.wav",
+    "36": "takes/j36.wav",
+    "37": "takes/j37.wav",
+    "38": "takes/j38.wav",
+    "39": "takes/m39.wav",
+    "40": "takes/j40.wav",
+    "41": "takes/m41.wav",
+    "42": "takes/c42.wav"
+  },
+  "timing": {
+    "3": [
+      6.1,
+      10.04
+    ],
+    "5": [
+      10.18,
+      11.925
+    ],
+    "12": [
+      23.33,
+      24.975
+    ],
+    "38": [
+      79.975,
+      81.975
+    ],
+    "39": [
+      81.94,
+      84.005
+    ],
+    "41": [
+      85.25,
+      87.54
+    ],
+    "42": [
+      87.985,
+      89.245
+    ]
+  }
+}

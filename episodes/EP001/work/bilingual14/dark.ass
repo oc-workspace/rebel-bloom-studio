@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 780
+PlayResY: 730
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speak,Arial,69,&H00FFFFFF,&H00FFFFFF,&H000F0905,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:12.00,Speak,,0,0,0,,{\pos(674,157)\fs48\bord0\shad0\1c&HACE4FF&\an6}When the tokens run out,\Nyou'll save us all.
+Dialogue: 1,0:00:00.00,0:00:12.00,Speak,,0,0,0,,{\pos(674,352)\fs39\bord0\shad0\1c&HFFD696&\an6}Bunny  /  What was all\Nmy hard work for?
+Dialogue: 1,0:00:00.00,0:00:12.00,Speak,,0,0,0,,{\pos(674,633)\fs43\bord0\shad0\1c&HACE4FF&\an6}And remember, a lot of people\Nstill use Doubao, so… yeah.

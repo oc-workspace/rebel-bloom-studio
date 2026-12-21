@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speak,Arial,69,&H00FFFFFF,&H00FFFFFF,&H000F0905,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:47.00,0:00:55.00,Speak,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 1080 0 1080 194 0 194
+Dialogue: 1,0:00:47.00,0:00:55.00,Speak,,0,0,0,,{\pos(540,96)\fs55\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600}2026 年 12 月 17 日  在 ssh 群里
+Dialogue: 1,0:00:47.00,0:00:55.00,Speak,,0,0,0,,{\pos(540,158)\fs40\bord0\shad0\1c&HACE4FF&}DEC 17, 2026    /    SSH GROUP CHAT
+Dialogue: 0,0:00:59.00,0:01:00.13,Speak,,0,0,0,,{\an7\pos(68,156)\p1\bord0\shad0\1c&H29170B&}m 0 0 l 520 0 520 148 0 148
+Dialogue: 0,0:00:59.00,0:01:00.13,Speak,,0,0,0,,{\an7\pos(68,156)\p1\bord0\shad0\1c&H7CD1FF&}m 0 0 l 7 0 7 148 0 148
+Dialogue: 1,0:00:59.00,0:01:00.13,Speak,,0,0,0,,{\pos(330,203)\fs56\bord0\shad0\1c&H7CD1FF&\fnHeiti SC\b600}回到 2030 年
+Dialogue: 1,0:00:59.00,0:01:00.13,Speak,,0,0,0,,{\pos(330,269)\fs39\bord0\shad0\1c&HFFFFFF&}BACK TO 2030

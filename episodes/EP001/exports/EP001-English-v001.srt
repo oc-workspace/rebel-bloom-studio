@@ -1,0 +1,164 @@
+1
+00:00:00,000 --> 00:00:02,000
+Monday, 2030 · 9:00 AM / R&D
+
+2
+00:00:02,000 --> 00:00:04,500
+GPT is at capacity.
+Try a different model.
+
+3
+00:00:04,600 --> 00:00:07,000
+Half an hour later
+
+4
+00:00:07,180 --> 00:00:08,160
+Wang.
+
+5
+00:00:08,220 --> 00:00:10,340
+I've been standing here
+for half an hour.
+
+6
+00:00:10,420 --> 00:00:12,300
+Why haven't you
+started coding?
+
+7
+00:00:12,560 --> 00:00:14,360
+I've been typing
+the whole time.
+
+8
+00:00:15,250 --> 00:00:16,950
+Face recognition is down!
+
+9
+00:00:17,000 --> 00:00:18,280
+Over a thousand of us
+
+10
+00:00:18,280 --> 00:00:19,980
+are locked out of the office!
+
+11
+00:00:20,000 --> 00:00:21,530
+Engineering, gather round!
+
+12
+00:00:21,580 --> 00:00:23,530
+Who can still code by hand?
+
+13
+00:00:24,310 --> 00:00:25,930
+I can write prompts.
+
+14
+00:00:26,000 --> 00:00:27,020
+Stay on the line.
+
+15
+00:00:27,020 --> 00:00:29,000
+Tell her to get her ID badge.
+
+16
+00:00:29,000 --> 00:00:30,680
+Four years earlier · Dec 17, 2026
+The SSH group chat
+
+17
+00:00:30,680 --> 00:00:33,780
+Bunny: That took me, what,
+less than five minutes?
+
+18
+00:00:34,080 --> 00:00:36,970
+What was all my hard work for?
+
+19
+00:00:37,000 --> 00:00:41,000
+Rebel Bloom: When the tokens run out,
+you'll save us all.
+
+20
+00:00:42,150 --> 00:00:44,000
+What about the old
+badge system?
+
+21
+00:00:44,030 --> 00:00:44,970
+Still there.
+
+22
+00:00:45,000 --> 00:00:47,440
+But we dropped badge access
+in the last update.
+
+23
+00:00:47,680 --> 00:00:49,280
+Then I'll code it back in.
+
+24
+00:00:50,560 --> 00:00:51,950
+What's he doing?
+
+25
+00:00:52,170 --> 00:00:53,570
+The ancient art of coding.
+
+26
+00:00:54,280 --> 00:00:55,450
+It's in the textbooks.
+
+27
+00:00:55,630 --> 00:00:57,930
+He hasn't hit Tab once!
+
+28
+00:01:02,000 --> 00:01:04,000
+Badge check passed.
+Badge access restored.
+
+29
+00:01:04,100 --> 00:01:05,610
+Tap your badge.
+
+30
+00:01:06,300 --> 00:01:07,930
+We're in!
+
+31
+00:01:08,200 --> 00:01:10,910
+What was all my hard work for?
+
+32
+00:01:15,000 --> 00:01:16,080
+Bunny.
+
+33
+00:01:16,250 --> 00:01:16,990
+Hm?
+
+34
+00:01:17,000 --> 00:01:19,940
+Scroll back up a bit.
+Those last two lines.
+
+35
+00:01:20,000 --> 00:01:22,580
+Internal livestream · 3,862 viewers
+
+36
+00:01:22,630 --> 00:01:24,880
+The branch office is
+still copying them down.
+
+37
+00:01:25,180 --> 00:01:28,000
+So what was all your hard work for?
+
+38
+00:01:31,560 --> 00:01:34,620
+You just taught the next
+generation of AI a lesson.

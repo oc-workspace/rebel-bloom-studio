@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speak,Arial,69,&H00FFFFFF,&H00FFFFFF,&H000F0905,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.03,0:00:01.80,Speak,,0,0,0,,{\fad(0,220)\an7\alpha&H13&\pos(398,1140)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 284 0 284 120 0 120
+Dialogue: 1,0:00:00.03,0:00:01.80,Speak,,0,0,0,,{\fad(0,220)\pos(540,1200)\fs64\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}00:00
+Dialogue: 0,0:00:00.39,0:00:01.80,Speak,,0,0,0,,{\fad(0,220)\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:00.39,0:00:01.80,Speak,,0,0,0,,{\fad(0,220)\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我在等零点。
+Dialogue: 1,0:00:00.39,0:00:01.80,Speak,,0,0,0,,{\fad(0,220)\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I was waiting for midnight.

@@ -1,0 +1,269 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Speak,Arial,69,&H00FFFFFF,&H00FFFFFF,&H000F0905,&H90000000,-1,0,0,0,100,100,0,0,1,4,2,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.17,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:00.00,0:00:01.17,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:00.00,0:00:01.17,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}10 条主拍   /   即梦积分
+Dialogue: 1,0:00:00.00,0:00:01.17,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}100
+Dialogue: 0,0:00:01.17,0:00:03.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:01.17,0:00:03.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:01.17,0:00:03.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}10 条主拍   /   即梦积分
+Dialogue: 1,0:00:01.17,0:00:03.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}100  →  99
+Dialogue: 0,0:00:00.00,0:00:03.00,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,1263)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:00.00,0:00:03.00,Speak,,0,0,0,,{\pos(540,1310)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}技术群小剧场   ·   幕后 01
+Dialogue: 0,0:00:04.42,0:00:06.15,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:04.42,0:00:06.15,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}群友   /   国宝级叛逆花
+Dialogue: 0,0:00:07.62,0:00:09.47,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:07.62,0:00:09.47,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:07.62,0:00:09.47,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}技术群小剧场   /   幕后 01
+Dialogue: 1,0:00:07.62,0:00:09.47,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}导演也是我
+Dialogue: 0,0:00:09.47,0:00:11.33,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:09.47,0:00:11.33,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}GPT 挂了，全公司等他写代码开门
+Dialogue: 0,0:00:11.33,0:00:14.00,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:11.33,0:00:14.00,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}导演   /   国宝级叛逆花
+Dialogue: 0,0:00:11.33,0:00:13.98,Speak,,0,0,0,,{\an7\alpha&H13&\pos(114,1265)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 852 0 852 120 0 120
+Dialogue: 1,0:00:11.33,0:00:13.98,Speak,,0,0,0,,{\pos(540,1325)\fs64\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}开拍前，先问 AI
+Dialogue: 0,0:00:14.00,0:00:15.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:14.00,0:00:15.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:14.00,0:00:15.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}第一晚   /   即梦赠送
+Dialogue: 1,0:00:14.00,0:00:15.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}40 分
+Dialogue: 0,0:00:15.00,0:00:18.65,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:15.00,0:00:18.65,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}试拍 01      挽起袖口      −5 分
+Dialogue: 0,0:00:18.65,0:00:20.03,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:18.65,0:00:20.03,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}试拍 01    /    袖口放大回看
+Dialogue: 0,0:00:22.00,0:00:24.98,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:22.00,0:00:24.98,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}试拍 02      重拍袖口      −5 分
+Dialogue: 0,0:00:25.00,0:00:27.22,Speak,,0,0,0,,{\an7\alpha&H0A&\pos(112,855)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 856 0 856 308 0 308
+Dialogue: 1,0:00:25.00,0:00:27.22,Speak,,0,0,0,,{\pos(540,925)\fs46\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}EP001    /    剧本第九稿
+Dialogue: 1,0:00:25.00,0:00:27.22,Speak,,0,0,0,,{\pos(540,1050)\fs82\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}（ 挽 起 袖 口 ）
+Dialogue: 2,0:00:26.04,0:00:27.22,Speak,,0,0,0,,{\an7\alpha&H00&\pos(293,1045)\p1\bord0\shad0\1c&H6F82FF&}m 0 0 l 494 0 494 12 0 12
+Dialogue: 0,0:00:27.22,0:00:30.00,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:27.22,0:00:30.00,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}试拍 03      双手就位      −5 分
+Dialogue: 0,0:00:30.00,0:00:32.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:30.00,0:00:32.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H6F82FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:30.00,0:00:32.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}开场 5 条
+Dialogue: 1,0:00:30.00,0:00:32.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H6F82FF&\fnHeiti SC\b600\fad(70,0)}25  →  0
+Dialogue: 0,0:00:32.00,0:00:35.00,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:00:32.00,0:00:35.00,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}当晚看到的会员价    首月 ¥33
+Dialogue: 0,0:00:35.00,0:00:36.92,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:35.00,0:00:36.92,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:35.00,0:00:36.92,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}当晚   /   刷新前
+Dialogue: 1,0:00:35.00,0:00:36.92,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}23:59
+Dialogue: 0,0:00:36.92,0:00:39.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:36.92,0:00:39.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:36.92,0:00:39.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}过了零点
+Dialogue: 1,0:00:36.92,0:00:39.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}0  →  40 分
+Dialogue: 0,0:00:39.00,0:00:42.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:39.00,0:00:42.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:39.00,0:00:42.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}分镜已排好
+Dialogue: 1,0:00:39.00,0:00:42.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}8 条 × 5 分
+Dialogue: 0,0:00:42.00,0:00:44.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:42.00,0:00:44.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:42.00,0:00:44.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}另一个账号   /   据当次制作记录整理
+Dialogue: 1,0:00:42.00,0:00:44.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}我的另一个抖音号
+Dialogue: 0,0:00:44.00,0:00:46.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:44.00,0:00:46.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:44.00,0:00:46.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}另一个账号   /   据当次制作记录整理
+Dialogue: 1,0:00:44.00,0:00:46.00,Speak,,0,0,0,,{\pos(540,276)\fs57\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}100    /    穿屏限免
+Dialogue: 0,0:00:46.00,0:00:47.98,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:46.00,0:00:47.98,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:46.00,0:00:47.98,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}另一个账号   /   据当次制作记录整理
+Dialogue: 1,0:00:46.00,0:00:47.98,Speak,,0,0,0,,{\pos(540,276)\fs57\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}默认 4 张  →  只要 1 张
+Dialogue: 0,0:00:47.98,0:00:50.11,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:47.98,0:00:50.11,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:47.98,0:00:50.11,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}另一个账号   /   据当次制作记录整理
+Dialogue: 1,0:00:47.98,0:00:50.11,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}100 − 3  =  97
+Dialogue: 0,0:00:50.11,0:00:51.75,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:50.11,0:00:51.75,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:50.11,0:00:51.75,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}另一个账号   /   据当次制作记录整理
+Dialogue: 1,0:00:50.11,0:00:51.75,Speak,,0,0,0,,{\pos(540,276)\fs57\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}图片任务   +10    /    视频任务   +25
+Dialogue: 0,0:00:51.75,0:00:54.68,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:51.75,0:00:54.68,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:51.75,0:00:54.68,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}另一个账号   /   据当次制作记录整理
+Dialogue: 1,0:00:51.75,0:00:54.68,Speak,,0,0,0,,{\pos(540,276)\fs57\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}97 + 35  =  132
+Dialogue: 0,0:00:52.00,0:00:54.68,Speak,,0,0,0,,{\an7\alpha&H13&\pos(114,1220)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 852 0 852 120 0 120
+Dialogue: 1,0:00:52.00,0:00:54.68,Speak,,0,0,0,,{\pos(540,1280)\fs64\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}穿屏、工牌、开门  ·  限免
+Dialogue: 0,0:00:54.68,0:00:56.77,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:54.68,0:00:56.77,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:54.68,0:00:56.77,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}另一个账号   /   据当次制作记录整理
+Dialogue: 1,0:00:54.68,0:00:56.77,Speak,,0,0,0,,{\pos(540,276)\fs57\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}132 − 33  =  99
+Dialogue: 0,0:00:56.77,0:01:00.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:00:56.77,0:01:00.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:00:56.77,0:01:00.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}10 条视频 ＋ 1 张图    /    扣 36，领 35
+Dialogue: 1,0:00:56.77,0:01:00.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}净少 1 分
+Dialogue: 0,0:01:00.00,0:01:01.65,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:01:00.00,0:01:01.65,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}后来，录对白时   /   V02
+Dialogue: 0,0:01:01.76,0:01:03.12,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:01:01.76,0:01:03.12,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}倒回去，再听一遍
+Dialogue: 0,0:01:04.80,0:01:06.80,Speak,,0,0,0,,{\an7\alpha&H0A&\pos(112,855)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 856 0 856 308 0 308
+Dialogue: 1,0:01:04.80,0:01:06.80,Speak,,0,0,0,,{\pos(540,925)\fs46\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}EP001    /    剧本第九稿
+Dialogue: 1,0:01:04.80,0:01:06.80,Speak,,0,0,0,,{\pos(540,1050)\fs82\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}（ 挽 起 袖 口 ）
+Dialogue: 2,0:01:05.45,0:01:06.80,Speak,,0,0,0,,{\an7\alpha&H00&\pos(293,1045)\p1\bord0\shad0\1c&H6F82FF&}m 0 0 l 494 0 494 12 0 12
+Dialogue: 0,0:01:06.80,0:01:09.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:01:06.80,0:01:09.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H6F82FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:01:06.80,0:01:09.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}兔子弟省下的一个字
+Dialogue: 1,0:01:06.80,0:01:09.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H6F82FF&\fnHeiti SC\b600\fad(70,0)}工牌   ＿   出来
+Dialogue: 0,0:01:09.00,0:01:10.78,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:01:09.00,0:01:10.78,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}整句补录   /   V05
+Dialogue: 0,0:01:10.78,0:01:14.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:01:10.78,0:01:14.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:01:10.78,0:01:14.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}10 条主拍净少 1 分
+Dialogue: 1,0:01:10.78,0:01:14.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}补一个「拿」   −4 分
+Dialogue: 0,0:01:14.00,0:01:17.07,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:01:14.00,0:01:17.07,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:01:14.00,0:01:17.07,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}EP001   /   即梦原片库
+Dialogue: 1,0:01:14.00,0:01:17.07,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}41 条原片，含废片
+Dialogue: 0,0:01:14.00,0:01:17.07,Speak,,0,0,0,,{\an7\alpha&H00&\pos(919,1506)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 162 0 162 278 0 278
+Dialogue: 0,0:01:14.00,0:01:17.07,Speak,,0,0,0,,{\an7\alpha&H13&\pos(114,1280)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 852 0 852 120 0 120
+Dialogue: 1,0:01:14.00,0:01:17.07,Speak,,0,0,0,,{\pos(540,1340)\fs64\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}两号共扣 187 分，最后余 28 分
+Dialogue: 0,0:01:17.10,0:01:19.84,Speak,,0,0,0,,{\an7\alpha&H32&\pos(72,143)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 936 0 936 96 0 96
+Dialogue: 1,0:01:17.10,0:01:19.84,Speak,,0,0,0,,{\pos(540,190)\fs49\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}试拍 01 也在里面
+Dialogue: 0,0:01:19.84,0:01:22.40,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:01:19.84,0:01:22.40,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&HCEF581&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:01:19.84,0:01:22.40,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}我原来的努力算什么
+Dialogue: 1,0:01:19.84,0:01:22.40,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&HCEF581&\fnHeiti SC\b600\fad(70,0)}正片  01:53
+Dialogue: 0,0:01:22.40,0:01:24.05,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:01:22.40,0:01:24.05,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:01:22.40,0:01:24.05,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}第一集   /   即梦会员及充值
+Dialogue: 1,0:01:22.40,0:01:24.05,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}合计  · · ·
+Dialogue: 0,0:01:24.05,0:01:25.00,Speak,,0,0,0,,{\an7\alpha&H16&\pos(70,144)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 940 0 940 188 0 188
+Dialogue: 0,0:01:24.05,0:01:25.00,Speak,,0,0,0,,{\an7\alpha&H00&\pos(70,144)\p1\bord0\shad0\1c&H8AD3FF&}m 0 0 l 9 0 9 188 0 188
+Dialogue: 1,0:01:24.05,0:01:25.00,Speak,,0,0,0,,{\pos(540,196)\fs50\bord0\shad0\1c&HFFFFFF&\fnHeiti SC\b600}第一集   /   即梦会员及充值
+Dialogue: 1,0:01:24.05,0:01:25.00,Speak,,0,0,0,,{\pos(540,276)\fs72\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600\fad(70,0)}¥ 0
+Dialogue: 0,0:01:27.66,0:01:29.61,Speak,,0,0,0,,{\an7\alpha&H13&\pos(114,1130)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 852 0 852 120 0 120
+Dialogue: 1,0:01:27.66,0:01:29.61,Speak,,0,0,0,,{\pos(540,1190)\fs64\bord0\shad0\1c&H8AD3FF&\fnHeiti SC\b600}00:00
+Dialogue: 0,0:00:00.05,0:00:02.95,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:00.05,0:00:02.95,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}拍了十条，怎么还剩九十九分？
+Dialogue: 1,0:00:00.05,0:00:02.95,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Ten clips, and I've still got 99 credits?
+Dialogue: 0,0:00:04.55,0:00:06.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:04.55,0:00:06.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}你就是救世主。
+Dialogue: 1,0:00:04.55,0:00:06.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}you'll save us all.
+Dialogue: 0,0:00:06.00,0:00:07.95,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:06.00,0:00:07.95,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我连短视频都没拍过，
+Dialogue: 1,0:00:06.00,0:00:07.95,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I'd never even made a short.
+Dialogue: 0,0:00:07.95,0:00:10.15,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:07.95,0:00:10.15,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}就敢拿这句话拍动画。
+Dialogue: 1,0:00:07.95,0:00:10.15,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}So I animated that chat message.
+Dialogue: 0,0:00:10.15,0:00:11.96,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:10.15,0:00:11.96,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}开拍前，我还问了它一句。
+Dialogue: 1,0:00:10.15,0:00:11.96,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}First, I asked my AI partner…
+Dialogue: 0,0:00:11.96,0:00:13.82,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:11.96,0:00:13.82,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}咱俩的 Token 够吗？
+Dialogue: 1,0:00:11.96,0:00:13.82,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Do we have enough tokens?
+Dialogue: 0,0:00:14.00,0:00:15.90,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:14.00,0:00:15.90,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}头一条，让他帅一下。
+Dialogue: 1,0:00:14.00,0:00:15.90,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}First shot. Let's make him look cool.
+Dialogue: 0,0:00:15.90,0:00:17.58,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:15.90,0:00:17.58,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}那就给它写回来。
+Dialogue: 1,0:00:15.90,0:00:17.58,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Then I'll code it back in.
+Dialogue: 0,0:00:18.43,0:00:20.08,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:18.43,0:00:20.08,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}羊毛还没薅到手，
+Dialogue: 1,0:00:18.43,0:00:20.08,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I went looking for freebies…
+Dialogue: 0,0:00:20.08,0:00:22.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:20.08,0:00:22.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}先把人家袖子薅破了。
+Dialogue: 1,0:00:20.08,0:00:22.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}and ripped his sleeve instead.
+Dialogue: 0,0:00:22.00,0:00:22.76,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:22.00,0:00:22.76,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}重来。
+Dialogue: 1,0:00:22.00,0:00:22.76,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Take two.
+Dialogue: 0,0:00:23.38,0:00:25.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:23.38,0:00:25.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}哎，你往哪儿撸呢？
+Dialogue: 1,0:00:23.38,0:00:25.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Hey, which way are you rolling it?
+Dialogue: 0,0:00:25.00,0:00:27.33,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:25.00,0:00:27.33,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}十五分下去，我想通了。
+Dialogue: 1,0:00:25.00,0:00:27.33,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Fifteen credits later, it hit me.
+Dialogue: 0,0:00:27.50,0:00:30.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:27.50,0:00:30.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}穿长袖……也能写代码吧？
+Dialogue: 1,0:00:27.50,0:00:30.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}You can code in long sleeves, right?
+Dialogue: 0,0:00:30.00,0:00:31.95,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:30.00,0:00:31.95,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}开场拍完，没分了。
+Dialogue: 1,0:00:30.00,0:00:31.95,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Opening done. Zero credits left.
+Dialogue: 0,0:00:31.95,0:00:35.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:31.95,0:00:35.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}会员都看好了，首月三十三块。
+Dialogue: 1,0:00:31.95,0:00:35.00,Speak,,0,0,0,,{\pos(540,1610)\fs41\bord1\shad2\1c&HCEF581&}I priced a subscription. ¥33 for month one.
+Dialogue: 0,0:00:35.00,0:00:36.86,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:35.00,0:00:36.86,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}过了十二点，我一刷。
+Dialogue: 1,0:00:35.00,0:00:36.86,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I hit refresh after midnight.
+Dialogue: 0,0:00:36.95,0:00:38.97,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:36.95,0:00:38.97,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}诶？又有四十分了！
+Dialogue: 1,0:00:36.95,0:00:38.97,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Wait. Forty more credits!
+Dialogue: 0,0:00:39.00,0:00:42.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:39.00,0:00:42.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}还好它排好了分镜，正好拍八条。
+Dialogue: 1,0:00:39.00,0:00:42.00,Speak,,0,0,0,,{\pos(540,1610)\fs41\bord1\shad2\1c&HCEF581&}AI had my shot list ready. Eight more clips!
+Dialogue: 0,0:00:42.00,0:00:44.74,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:42.00,0:00:44.74,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我又登了自己的另一个抖音号。
+Dialogue: 1,0:00:42.00,0:00:44.74,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Then I tried my other Douyin account.
+Dialogue: 0,0:00:44.80,0:00:46.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:44.80,0:00:46.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}一百分。
+Dialogue: 1,0:00:44.80,0:00:46.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}A hundred credits.
+Dialogue: 0,0:00:46.00,0:00:48.99,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:46.00,0:00:48.99,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}默认出四张图，我愣是改成一张。
+Dialogue: 1,0:00:46.00,0:00:48.99,Speak,,0,0,0,,{\pos(540,1610)\fs41\bord1\shad2\1c&HCEF581&}It defaulted to four images. I picked one.
+Dialogue: 0,0:00:49.00,0:00:51.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:49.00,0:00:51.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}三分我都心疼。
+Dialogue: 1,0:00:49.00,0:00:51.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Even three credits hurt.
+Dialogue: 0,0:00:51.00,0:00:53.26,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:51.00,0:00:53.26,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}结果任务奖励三十五。
+Dialogue: 1,0:00:51.00,0:00:53.26,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Then I got 35 back in rewards.
+Dialogue: 0,0:00:53.26,0:00:56.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:53.26,0:00:56.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}三条限免，七条花了三十三。
+Dialogue: 1,0:00:53.26,0:00:56.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Three free clips. Seven for 33 credits.
+Dialogue: 0,0:00:56.00,0:00:57.96,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:56.00,0:00:57.96,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}还真剩九十九。
+Dialogue: 1,0:00:56.00,0:00:57.96,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I really did have 99 left.
+Dialogue: 0,0:00:58.00,0:00:59.95,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:00:58.00,0:00:59.95,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我可太会过了。
+Dialogue: 1,0:00:58.00,0:00:59.95,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I'm so good with money.
+Dialogue: 0,0:01:00.00,0:01:01.60,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:00.00,0:01:01.60,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}让她把工牌出来。
+Dialogue: 1,0:01:00.00,0:01:01.60,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Tell her to ___ out her badge.
+Dialogue: 0,0:01:01.76,0:01:02.99,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:01.76,0:01:02.99,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}工牌  ＿  出来。
+Dialogue: 1,0:01:01.76,0:01:02.99,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}___ out her badge.
+Dialogue: 0,0:01:03.13,0:01:03.98,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:03.13,0:01:03.98,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}「拿」呢？
+Dialogue: 1,0:01:03.13,0:01:03.98,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Where's “take”?
+Dialogue: 0,0:01:04.00,0:01:06.68,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:04.00,0:01:06.68,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我自己删四个字，没事。
+Dialogue: 1,0:01:04.00,0:01:06.68,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I cut four characters. Totally fine.
+Dialogue: 0,0:01:06.68,0:01:09.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:06.68,0:01:09.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}他帮我省一个，我急了。
+Dialogue: 1,0:01:06.68,0:01:09.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}He skips one, and I lose it.
+Dialogue: 0,0:01:09.00,0:01:10.79,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:09.00,0:01:10.79,Speak,,0,0,0,,{\pos(540,1517)\fs72\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}让她把工牌{\1c&H8AD3FF&}拿{\1c&HFFFFFF&}出来。
+Dialogue: 1,0:01:09.00,0:01:10.79,Speak,,0,0,0,,{\pos(540,1610)\fs41\bord1\shad2\1c&HCEF581&}Tell her to {\1c&H8AD3FF&}take{\1c&HCEF581&} out her badge.
+Dialogue: 0,0:01:10.80,0:01:13.12,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:10.80,0:01:13.12,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}就为这个「拿」，整句重录。
+Dialogue: 1,0:01:10.80,0:01:13.12,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I redid the whole line for “take”.
+Dialogue: 0,0:01:13.15,0:01:14.00,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:13.15,0:01:14.00,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}四分。
+Dialogue: 1,0:01:13.15,0:01:14.00,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Four credits.
+Dialogue: 0,0:01:14.00,0:01:16.92,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:14.00,0:01:16.92,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}最后攒了四十一条原片。
+Dialogue: 1,0:01:14.00,0:01:16.92,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I ended up with 41 clips.
+Dialogue: 0,0:01:17.10,0:01:19.80,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:17.10,0:01:19.80,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}嗯，破袖子也算。
+Dialogue: 1,0:01:17.10,0:01:19.80,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Yep. The torn sleeve counts.
+Dialogue: 0,0:01:20.00,0:01:22.10,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:20.00,0:01:22.10,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}正片一分五十三秒。
+Dialogue: 1,0:01:20.00,0:01:22.10,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Final cut. One minute, 53 seconds.
+Dialogue: 0,0:01:22.10,0:01:24.08,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:22.10,0:01:24.08,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}即梦会员加充值，我花了……
+Dialogue: 1,0:01:22.10,0:01:24.08,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Jimeng subscription and top-ups?
+Dialogue: 0,0:01:24.09,0:01:24.98,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:24.09,0:01:24.98,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}零块。
+Dialogue: 1,0:01:24.09,0:01:24.98,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}Zero yuan.
+Dialogue: 0,0:01:25.00,0:01:27.66,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:25.00,0:01:27.66,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}他们在等兔子弟救场。
+Dialogue: 1,0:01:25.00,0:01:27.66,Speak,,0,0,0,,{\pos(540,1610)\fs41\bord1\shad2\1c&HCEF581&}They were waiting for Bunny to save the day.
+Dialogue: 0,0:01:28.03,0:01:29.60,Speak,,0,0,0,,{\an7\alpha&H22&\pos(42,1450)\p1\bord0\shad0\1c&H2C1A10&}m 0 0 l 996 0 996 213 0 213
+Dialogue: 1,0:01:28.03,0:01:29.60,Speak,,0,0,0,,{\pos(540,1517)\fs63\bord2\shad2\1c&HFFFFFF&\fnHeiti SC\b600}我在等零点。
+Dialogue: 1,0:01:28.03,0:01:29.60,Speak,,0,0,0,,{\pos(540,1610)\fs46\bord1\shad2\1c&HCEF581&}I was waiting for midnight.

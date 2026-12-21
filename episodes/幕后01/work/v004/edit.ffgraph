@@ -1,0 +1,9 @@
+[0:v]settb=1/30,setpts=N,split=2[clean][host];
+[clean]drawbox=920/1.5:1004:107:186:0x0B1729:t=fill:enable='between(n,2220,2311)',scale=486:864:flags=lanczos,setsar=1,format=yuv420p,split=3[qpicture][qtop][qtail];[qtop]crop=486:32:0:0,vflip,gblur=sigma=10:steps=2,eq=brightness=-0.075[qup];[qtail]crop=486:32:0:832,vflip,gblur=sigma=10:steps=2,eq=brightness=-0.075[qdown];[qup][qpicture][qdown]vstack=inputs=3,format=rgba,pad=720:1280:117:136[insert];
+[insert][1:v]overlay=format=rgb,format=yuv420p,ass=work/v004/quotes.ass:fontsdir=../EP001/work/bilingual14/fonts[quoted];
+[2:v]split=2[mon1][mon2];
+[mon1]trim=end_frame=100,settb=1/30,setpts=N+184[a];
+[mon2]trim=start_frame=45:end_frame=105,settb=1/30,setpts=N+1260[b];
+[host][a]overlay=eof_action=pass:enable='between(n,184,283)'[h1];
+[h1][b]overlay=eof_action=pass:enable='between(n,1260,1319)',ass=work/v001/titles.ass:fontsdir=../EP001/work/bilingual14/fonts[h2];
+[h2][quoted]overlay=enable='between(n,0,19)+between(n,90,183)+between(n,284,339)+between(n,450,600)+between(n,660,748)+between(n,817,959)+between(n,1170,1259)+between(n,1320,1469)+between(n,1552,1702)+between(n,1800,1849)+between(n,2070,2628)',format=yuv420p[final]
