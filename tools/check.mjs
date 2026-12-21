@@ -16,24 +16,30 @@ for (const [id,kind,p,n,h,...more] of catalog) {
   names.set(p,{n:Number(n),h}); ids.add(id);
 }
 const dir = 'episodes/幕后01/work/';
-const shots = rows(dir+'v005/引用镜头.tsv');
-let frame = 0;
-for(const [i,[number,a,b,mode,src]] of shots.entries()){
-  assert(+number===i && +a===frame && +b>frame, 'timeline '+i);
-  frame = +b;
-  const p=path.join('episodes/幕后01',src);
-  assert(names.has(p),p);
-  if(p.startsWith('episodes/EP001/'))assert.equal(mode,'手机引用');
+function checkEdit(shotVer, voVer, expectedFrames, pushStartSec) {
+  const sRows = rows(dir + shotVer + '/引用镜头.tsv');
+  let f = 0;
+  for (const [i, [number, a, b, mode, src]] of sRows.entries()) {
+    assert(+number === i && +a === f && +b > f, shotVer + ' timeline ' + i);
+    f = +b;
+    const p = path.join('episodes/幕后01', src);
+    assert(names.has(p), p);
+    if (p.startsWith('episodes/EP001/')) assert.equal(mode, '手机引用');
+  }
+  assert.equal(f, expectedFrames);
+  const tRows = rows(dir + voVer + '/旁白时间表.tsv');
+  const sel = JSON.parse(read(dir + voVer + '/select.json')).picks;
+  let prev = 0;
+  for (const [i, a, b, , , file] of tRows) {
+    assert(+a >= prev && +b > +a && +b < pushStartSec && file === sel[i], voVer + ' ' + file);
+    assert(names.has(dir + voVer + '/' + file), file);
+    prev = +b;
+  }
+  assert.equal(tRows.length, Object.keys(sel).length);
+  return {shots: sRows, frame: f, takes: tRows};
 }
-assert.equal(frame,2820);
-const takes=rows(dir+'v006/旁白时间表.tsv');
-const selected=JSON.parse(read(dir+'v006/select.json')).picks;
-let last=0;
-for(const [i,a,b,,,file] of takes){
-  assert(+a>=last && +b>+a && +b<89.4334 && file===selected[i],file);
-  assert(names.has(dir+'v006/'+file),file);last=+b;
-}
-assert.equal(takes.length,Object.keys(selected).length);
+checkEdit('v005', 'v006', 2820, 89.4334);
+const {shots, frame, takes} = checkEdit('v007', 'v007', 4080, 131.4334);
 let links=0;
 function walk(d=''){
   for(const e of fs.readdirSync(path.join(root,d),{withFileTypes:true})){
