@@ -18,6 +18,10 @@
 !.gitignore
 !.gitattributes
 # Never auto-add source captures, scratch, publishing bundles or credentials.
+**/private/
+**/unreleased/
+**/spoilers/
+**/studio-approved.json
 **/source/
 **/devlog/
 **/generated_images/

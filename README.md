@@ -1,5 +1,9 @@
 # Rebel Bloom Studio · 叛逆花工作室
 
+> 我们公开动画是怎么做出来的，把故事的惊喜留给第一次观看的你。
+
+从 EP002 起，制作期间分享技术探索与团队协作，作品上线后再分享经审核的创作资料。[了解公开范围](docs/publication.md)
+
 **新 Agent 加入**　请使用 [统一启动 Prompt](docs/agent-onboarding.md)。日常接班先按[工作区规范](docs/workspace-layout.md)确认角色和权限，再看 [当前交接单](docs/handoff.md)。
 
 **项目文档统一从根目录的 [docs/README.md](docs/README.md) 查阅。** 以后在 `docs/` 查看 [目录分工](docs/workspace-layout.md)、[当前任务](docs/handoff.md)、[交接模板](docs/handoff-template.md) 和 [每日进度](docs/progress/README.md)。本仓库公开。内部配置与原始媒体留在仓库外。
