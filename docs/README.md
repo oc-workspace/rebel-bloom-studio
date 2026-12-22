@@ -1,6 +1,6 @@
 # Rebel Bloom Studio 文档中心
 
-首次加入请使用 [统一启动 Prompt](agent-onboarding.md)。日常接班先看 [工作区目录与素材管理](workspace-layout.md) 和 [当前任务与交接](handoff.md)。开始修改前核对 [协作约定](../AGENTS.md)。
+首次加入请使用 [统一启动 Prompt](agent-onboarding.md)。日常接班先看 [工作区目录与素材管理](workspace-layout.md) 和 [当前任务与交接](handoff.md)。内部 Agent 按工作区规范读取本机私有配置。外部协作者可直接阅读公开资料。开始修改前核对 [协作约定](../AGENTS.md)。
 
 | 想确认什么 | 去哪里查 |
 | --- | --- |
@@ -19,4 +19,4 @@
 
 长期规范放在本目录，新增专题时在上表登记。当前交接单只保留仍需执行或确认的事项。已完成的工作按日期追加到 progress，由整合者维护当天唯一的日志和索引。制作细节、原始截图和私密记录留在素材库的 devlog。
 
-从本机 small-video 打开项目时，先看该目录的 docs/README.md，那里有本机路径、原片入口和本页的链接。两个目录的职责统一由 [工作区规范](workspace-layout.md) 定义。
+从本机 small-video 打开项目时，先看该目录的 docs/README.md，那里有本机工作区说明、原片入口和本页的链接。两个目录的职责统一由 [工作区规范](workspace-layout.md) 定义。

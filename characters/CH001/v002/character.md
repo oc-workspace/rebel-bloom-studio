@@ -1,6 +1,6 @@
 # CH001 · 兔子弟（已躺一年） · v002
 
-三视图与表情（本机 `turnaround.png`） · 原头像（本机 `../avatar.jpg`） · 初稿（本机 `../v001/turnaround.png`）
+三视图与表情（本机 `turnaround.png`） · 初稿（本机 `../v001/turnaround.png`）
 
 ## 造型
 

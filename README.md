@@ -1,8 +1,8 @@
 # Rebel Bloom Studio · 叛逆花工作室
 
-**新 Agent 加入**　请使用 [统一启动 Prompt](docs/agent-onboarding.md)。已加入的 Agent 继续工作时先看 [当前交接单](docs/handoff.md)。
+**新 Agent 加入**　请使用 [统一启动 Prompt](docs/agent-onboarding.md)。日常接班先按[工作区规范](docs/workspace-layout.md)确认角色和权限，再看 [当前交接单](docs/handoff.md)。
 
-**项目文档统一从根目录的 [docs/README.md](docs/README.md) 查阅。** 以后在 `docs/` 查看 [目录分工](docs/workspace-layout.md)、[当前任务](docs/handoff.md)、[交接模板](docs/handoff-template.md) 和 [每日进度](docs/progress/README.md)。本机 `rebel-bloom-studio` 是开发仓镜像，同级 `small-video` 存放影视素材。
+**项目文档统一从根目录的 [docs/README.md](docs/README.md) 查阅。** 以后在 `docs/` 查看 [目录分工](docs/workspace-layout.md)、[当前任务](docs/handoff.md)、[交接模板](docs/handoff-template.md) 和 [每日进度](docs/progress/README.md)。本仓库公开。内部配置与原始媒体留在仓库外。
 
 《技术群小剧场》的开发仓库。先看 [协作约定](AGENTS.md)、[角色设定](characters/README.md) 和 [进度](docs/progress/README.md)。
 

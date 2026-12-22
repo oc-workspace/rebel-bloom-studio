@@ -14,22 +14,25 @@
 - 幕后 01 的本集画面全屏，引用 EP001 的原片和成片均用 v004 手机框，保留 v005 片尾慢推和笑容。主创决定定稿与公开发布。
 - 不上传原始聊天、账号资料、凭据、未脱敏日志和媒体文件。确需传输二进制资产先确认范围。禁止把编辑输出直接写入素材原件。
 
+## 环境与公开范围
+
+本仓库公开。提交、日志、交接单及对话报告只写角色、相对路径和校验结论，不贴出配置值、主机别名、内部链接、凭据或原始命令输出。
+
+工作室已授权的内部 Agent 在当前机器读取 ~/.config/rebel-bloom-studio/environment.env 和同目录 private-instructions.md。配置按键值读取，仅展开路径开头的 $HOME，不执行文件内容。按[工作区规范](docs/workspace-layout.md)核对 STUDIO_ROLE 和工作树。配置缺失、不可读或角色不匹配时，按外部协作者模式阅读公开资料和核验文本，说明受影响的步骤。不得猜测连接信息、索要配置原文或尝试内部推送。
+
 ## 服务器端原地开发
 
-开发机为 `rococo-oc-workplace`，根目录为 `/work/oc-projects/rebel-bloom-studio`，开发主线为 `oc-workspace/rebel-bloom-studio` 的 `main`。先核对 pwd、git rev-parse --show-toplevel、git status --short --branch、git remote -v。分支任务须核对自己的工作树和上游。
+工作室正式文本、代码与协作记录在 DEV_ROOT 原地修改。素材机通过 DEV_HOST 连接，在目标机器重新确认角色、仓库根目录、分支、上游和工作树状态。远程写入按内部说明操作，不在镜像或临时目录中转补丁。镜像仅作阅读、核验和快进同步。
 
-本机会话使用 SSH 和带单引号定界符的 Here-Doc 在开发机原地写入，新文件先 set -C。局部修改在远端用 Node.js 唯一块匹配替换。小范围跨文件变更先 git apply --check 再应用。也可以在核对过工作区的 Remote-SSH 中编辑。禁止在本地镜像、scratch 或临时目录先落草稿或补丁再上传。本地镜像用 git pull --ff-only 同步。
+每个工作日维护一份 docs/progress/YYYY-MM-DD.md，同日追加，更新进度索引。记录决策、变更、核验和下一步。
 
-每个有工作记录的自然日只维护一个 docs/progress/YYYY-MM-DD.md，同日追加，并更新 docs/progress/README.md。记录范围、决策、完成项、提交、验证、部署证据、阻塞和下一步，未发生项可省。勿写入敏感信息。推送前执行以下检查并审阅新增与暂存内容。
+推送前检查所有待提交文件，包括未跟踪文件。发现未知或并发修改时停下协调。
 
 ```sh
-source ~/.profile
 git status --short --branch
 git diff --check
 git diff --cached --check
 node tools/check.mjs
 ```
 
-确认工作树所有变更都属于此次任务，且已核对当日日志和索引后，在开发机运行 `oc-push "提交说明"`。脚本会 git add -A，遇到并发或未知修改先停。首次建仓使用 oc-create-repo。确认 GitHub 分支提交后再同步本机镜像。
-
-生产发布需单独授权，仅在 rococo-root 的隔离目录按 [发布脚本说明](https://github.com/oc-workspace/openclaw-workspace/blob/main/openclaw-开发与生产发布脚本说明.md) 操作。参见 [远程编辑规范](https://github.com/oc-workspace/openclaw-workspace/blob/main/docs/server-side-agent-editing-standard.md)。
+核对全部差异与当日日志后，按私有说明使用 PUSH_COMMAND 指定的提交工具。先确认其暂存范围。核对 GitHub 分支提交后再同步镜像。生产部署需主创单独授权，按内部发布规范执行。

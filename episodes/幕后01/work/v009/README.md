@@ -39,14 +39,14 @@
 
 - 复核 37 句原文与原速，所有旁白含笑声与 `work/v007/actors.wav` 的 8 句同期声零碰撞。配乐用 `work/v007/score.wav`。保留 v004 手机框和 v005 片尾慢推。最后人声在 131.35 秒前收净，131.4334 秒起不再有人声。
 - 按原规范第六节交四段试映、全片和中英字幕。检查 61 镜、4080 帧、136.00 秒、音画时长差小于 0.08 秒、综合响度 −16 ± 0.5 LUFS、真峰值不高于 −1.5 dBTP。主创审阅前不定稿、不发布。
-- 按 [协作约定](../../../../AGENTS.md) 更新正式脚本、选音及镜头表、素材清单、进度和交接。开发机运行 `node tools/check.mjs`，Mac 镜像同步后运行 `node tools/check.mjs --media-root ../small-video`。当前工具的整片统计对应 v008，不能代替 v009 成片验收。
+- 按 [协作约定](../../../../AGENTS.md) 更新正式脚本、选音及镜头表、素材清单、进度和交接。开发机运行 `node tools/check.mjs`，Mac 镜像同步后运行 `node tools/check.mjs --media-root "$MEDIA_ROOT"`。当前工具的整片统计对应 v008，不能代替 v009 成片验收。
 
 ## 给 Antigravity 的接力指令
 
 已入组的 Agent 接正式分工时使用。首次入组仍按 [统一启动 Prompt](../../../../docs/agent-onboarding.md) 熟悉项目。
 
 ```text
-你现在正式接手《技术群小剧场》幕后 01《薅羊毛》的 BTS001-VO-009。请按最新 main 的 AGENTS.md、docs/README.md、docs/workspace-layout.md、docs/handoff.md 和 episodes/幕后01/work/v009/README.md 执行，通读本集 v009 配音说明。读取不到必要规范或核验失败时，先报告并暂停受影响的工作。
+先按 docs/workspace-layout.md 核对本机角色及配置。没有素材权限时只做文本核验，报告缺项，不启动制作。你现在正式接手《技术群小剧场》幕后 01《薅羊毛》的 BTS001-VO-009。请按最新 main 的 AGENTS.md、docs/README.md、docs/workspace-layout.md、docs/handoff.md 和 episodes/幕后01/work/v009/README.md 执行，通读本集 v009 配音说明。读取不到必要规范或核验失败时，先报告并暂停受影响的工作。
 
 先核对本机素材，听 C/B/E/B 四组样带，看 v009E 笑场试映。按 selected.tsv 原样接入六条干声，保留 E 版完整笑声、气口和第 43 镜补拍。继续完成剩余 31 句，保持 CH002 阳光、干脆、有底气、像和熟人分享的语气。整片 37 句原文不改，1.000x 原速，避开 8 句同期声。保留手机框和片尾慢推，所有人声在 131.35 秒前结束。
 

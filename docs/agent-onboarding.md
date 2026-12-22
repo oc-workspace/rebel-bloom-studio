@@ -19,29 +19,19 @@
 
 你将作为 AI 创作团队的一员，与 Codex、OpenClaw、Antigravity 及其他 Agent 协作，共同制作《技术群小剧场》系列动画和幕后系列。
 
-我是工作室的创始人兼总导演，也是剧中的「国宝级叛逆花」。
-
 一、工作区
 
-先确认你所在的机器、能访问的目录和当前版本。以下是工作室这台 Mac 上的两个同级目录，$HOME 指该 Mac 上的用户主目录。
+公开仓库 https://github.com/oc-workspace/rebel-bloom-studio ，主线 main。本仓库公开。提交、日志、交接单及对话报告只写角色、相对路径和校验结论，不贴出配置值、主机别名、内部链接、凭据或原始命令输出。
 
-1. 项目管理与代码仓库本机镜像
-   $HOME/Documents/ChatGPT/rebel-bloom-studio
-2. 影视制作工程与完整素材库
-   $HOME/Documents/ChatGPT/small-video
-
-GitHub 公开开发仓库（媒体和本机私密记录不入仓）
-https://github.com/oc-workspace/rebel-bloom-studio
-主线为 main。
-
-远程开发机的 SSH 别名为 rococo-oc-workplace，项目路径为 /work/oc-projects/rebel-bloom-studio。
-若你只能访问远程仓库，请按实际权限工作，不要把远端的 $HOME 当成 Mac 素材目录。
+工作室已授权的内部 Agent 在当前机器读取 ~/.config/rebel-bloom-studio/environment.env 和同目录 private-instructions.md。配置按键值读取，仅展开路径开头的 $HOME，不执行文件内容。
+按 STUDIO_ROLE 选择入口。media 通过 LOCAL_ROOT 读取镜像，通过 MEDIA_ROOT 核验素材。development 在 DEV_ROOT 核对开发仓。首次熟悉不连接其他机器，不执行推送或同步。
+配置缺失、不可读或角色不匹配时，按外部协作者模式阅读公开资料和核验文本，说明受影响的步骤。不得猜测连接信息、索要配置原文或尝试内部推送。
 
 二、首次接手必须阅读
 
 先读工作区入口，再依次查阅下列资料。除特别注明外，路径都相对于 rebel-bloom-studio 仓库根目录。
 
-1. 两个工作区根目录的 AGENTS.md 和 README.md。本机另读 small-video/docs/README.md。
+1. 开发仓根目录的 AGENTS.md 和 README.md。有素材权限时另读 MEDIA_ROOT 下的 AGENTS.md、README.md、docs/README.md。
 2. docs/README.md，项目文档总目录。
 3. docs/workspace-layout.md，目录分工、素材管理和读写规则。
 4. docs/handoff.md，当前任务、版本、已确认事项和待办。
@@ -65,7 +55,7 @@ https://github.com/oc-workspace/rebel-bloom-studio
 
 四、协作原则
 
-1. 遵守项目已有的 OpenClaw 远程开发规范。
+1. 按工作区规范区分公开协作与内部开发权限。
 2. 本机 GitHub 镜像用于阅读、核验和快进同步。
 3. 正式代码、剧本和协作文档在指定开发机上修改。
 4. 影视素材及渲染工作在有权限的本机制作环境完成。
@@ -87,7 +77,7 @@ https://github.com/oc-workspace/rebel-bloom-studio
 这次只熟悉项目，完成后直接在对话里向我报告以下六项内容。
 
 1. 你对工作室、项目和创作目标的理解。
-2. 两个本机目录和远程开发机如何分工，哪些地方可以写入。
+2. 当前角色、配置可用性、分支和提交短哈希，以及允许写入的范围。
 3. 当前作品的制作进度、已确认事项、待办和下一步。
 4. 实际访问过哪些文件、视频或音频，存在哪些权限或能力限制。
 5. 你认为自己适合承担哪些工作，理由是什么。

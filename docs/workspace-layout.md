@@ -4,13 +4,17 @@
 
 ## 先确认自己在哪台机器
 
+工作室已授权的内部 Agent 在当前机器读取 ~/.config/rebel-bloom-studio/environment.env 和同目录 private-instructions.md。配置按键值读取，仅展开路径开头的 $HOME，不执行文件内容。切换机器后重新读取该机配置。配置缺失、不可读或角色不匹配时，按外部协作者模式阅读公开资料和核验文本，说明受影响的步骤。不得猜测连接信息、索要配置原文或尝试内部推送。
+
+下表以配置键表示位置。STUDIO_ROLE 为 media 时使用 Mac 两行，为 development 时使用开发机一行。DEV_HOST 供授权连接使用，PUSH_COMMAND 供开发机提交使用。下方命令假定已把核实的路径赋给当前终端的同名变量。首次只读接手跳过同步。
+
 | 工作区 | 位置 | 读写范围 |
 | --- | --- | --- |
-| 开发机 | 见 [协作约定](../AGENTS.md) 的服务器端原地开发说明 | 在这里编辑、校验、提交和推送。公开开发仓为 `oc-workspace/rebel-bloom-studio`，主线为 `main`。 |
-| Mac 本地镜像 | `$HOME/Documents/ChatGPT/rebel-bloom-studio` | 阅读仓库文件，运行只读核验。同步只用 `git pull --ff-only`，禁止在镜像改稿、提交、推送或渲染。 |
-| Mac 影视素材库 | `$HOME/Documents/ChatGPT/small-video` | 保存和读取原片、三视图、录音、穿帮素材、制作记录与历史导出。在独立制作副本中渲染，按新版本保存结果。 |
+| 开发机 | `DEV_ROOT` | 在这里编辑、校验、提交和推送。公开开发仓为 `oc-workspace/rebel-bloom-studio`，主线为 `main`。 |
+| Mac 本地镜像 | `LOCAL_ROOT` | 阅读仓库文件，运行只读核验。同步只用 `git pull --ff-only`，禁止在镜像改稿、提交、推送或渲染。 |
+| Mac 影视素材库 | `MEDIA_ROOT` | 保存和读取原片、三视图、录音、穿帮素材、制作记录与历史导出。在独立制作副本中渲染，按新版本保存结果。 |
 
-Mac 两个目录同级。下文的 `../small-video` 只用于这台 Mac 的镜像。换机器时显式指定素材根目录。开发机的 HOME 属于远程用户，不能据此寻找 Mac 文件。
+两个本机目录独立定位。开发机没有素材路径时，只核验文本和素材索引。
 
 ## 从哪个入口接手
 
@@ -24,7 +28,7 @@ Mac 两个目录同级。下文的 `../small-video` 只用于这台 Mac 的镜�
 开发机在仓库根目录执行，分支任务改用自己分配的工作树。
 
 ```sh
-cd /work/oc-projects/rebel-bloom-studio
+cd "${DEV_ROOT:?}" || exit 1
 pwd
 git rev-parse --show-toplevel
 git status --short --branch
@@ -36,7 +40,7 @@ node tools/check.mjs
 Mac 在本地镜像执行。先核对分支为 main、origin 属于工作室开发仓、工作树干净。缺权限、分支错误或有未知修改时保留现场，不强制重置。
 
 ```sh
-cd "$HOME/Documents/ChatGPT/rebel-bloom-studio"
+cd "${LOCAL_ROOT:?}" || exit 1
 git status --short --branch
 git remote -v
 ```
@@ -45,7 +49,7 @@ git remote -v
 
 ```sh
 git pull --ff-only
-export MEDIA_ROOT="$HOME/Documents/ChatGPT/small-video"
+: "${MEDIA_ROOT:?}"
 node tools/check.mjs --media-root "$MEDIA_ROOT"
 ```
 
@@ -64,6 +68,6 @@ shasum -a 256 "$file"
 
 ## 并行、交接与发布
 
-每项任务指定一个负责人、一个交付范围。并行任务各用独立分支、独立工作树和独立输出目录。交接时按 [模板](handoff-template.md) 汇报，整合者统一更新 [交接单](handoff.md) 和 [进度](progress/README.md)。发现相同目标文件被其他人修改时先协调，尤其注意 oc-push 会暂存全部变更。
+每项任务指定一个负责人、一个交付范围。并行任务各用独立分支、独立工作树和独立输出目录。交接时按 [模板](handoff-template.md) 汇报，整合者统一更新 [交接单](handoff.md) 和 [进度](progress/README.md)。发现相同目标文件被其他人修改时先协调，注意内部提交工具会暂存全部变更。
 
 网站仅预留 [site](../site/README.md)。公开页面只使用逐项获批的发布副本或公开地址。禁止将素材库、内部清单、工作日志或整个仓库作为公开静态目录。创建生产仓、发布站点和外发素材均须单独确认。

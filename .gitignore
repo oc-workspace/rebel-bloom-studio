@@ -29,6 +29,8 @@
 **/dist/
 **/.cache/
 **/.env*
+**/environment.env
+**/private-instructions.md
 **/secrets/
 **/credentials*
 **/*token*.json
