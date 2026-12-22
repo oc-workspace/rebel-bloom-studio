@@ -40,7 +40,8 @@ function checkEdit(shotVer, voVer, expectedFrames, pushStartSec) {
 }
 checkEdit('v005', 'v006', 2820, 89.4334);
 checkEdit('v007', 'v007', 4080, 131.4334);
-const {shots, frame, takes} = checkEdit('v008', 'v008', 4080, 131.4334);
+checkEdit('v008', 'v008', 4080, 131.4334);
+const {shots, frame, takes} = checkEdit('v009', 'v009', 4080, 131.4334);
 let links=0;
 function walk(d=''){
   for(const e of fs.readdirSync(path.join(root,d),{withFileTypes:true})){
