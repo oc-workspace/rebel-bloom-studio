@@ -6,7 +6,7 @@
 
 | 工作区 | 位置 | 读写范围 |
 | --- | --- | --- |
-| 开发机 | SSH 别名 `rococo-oc-workplace`，主工作树 `/work/oc-projects/rebel-bloom-studio` | 在这里编辑、校验、提交和推送。私有开发仓为 `oc-workspace/rebel-bloom-studio`，主线为 `main`。 |
+| 开发机 | 见 [协作约定](../AGENTS.md) 的服务器端原地开发说明 | 在这里编辑、校验、提交和推送。公开开发仓为 `oc-workspace/rebel-bloom-studio`，主线为 `main`。 |
 | Mac 本地镜像 | `$HOME/Documents/ChatGPT/rebel-bloom-studio` | 阅读仓库文件，运行只读核验。同步只用 `git pull --ff-only`，禁止在镜像改稿、提交、推送或渲染。 |
 | Mac 影视素材库 | `$HOME/Documents/ChatGPT/small-video` | 保存和读取原片、三视图、录音、穿帮素材、制作记录与历史导出。在独立制作副本中渲染，按新版本保存结果。 |
 

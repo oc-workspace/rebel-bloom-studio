@@ -30,7 +30,7 @@
 2. 影视制作工程与完整素材库
    $HOME/Documents/ChatGPT/small-video
 
-GitHub 私有开发仓库
+GitHub 公开开发仓库（媒体和本机私密记录不入仓）
 https://github.com/oc-workspace/rebel-bloom-studio
 主线为 main。
 

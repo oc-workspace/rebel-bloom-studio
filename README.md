@@ -11,7 +11,7 @@
 | 作品 | 协作入口 | 当前审片基准 |
 | --- | --- | --- |
 | EP001《我原来的努力算什么》 | [第十稿](episodes/EP001/EP001-v010.md) · [分镜](episodes/EP001/storyboards/v006/逐镜执行表.md) · [提示词](episodes/EP001/storyboards/v006/提示词总表.md) | [剪辑工程 v018](episodes/EP001/work/bridge18/render.py)，成片 1 分 53 秒 |
-| 幕后 01《薅羊毛》 | [第三稿](episodes/幕后01/幕后01-薅羊毛-剧本-v003.md) · [补拍提示词](episodes/幕后01/storyboards/v003/补拍提示词.md) · [GPT 配音说明](episodes/幕后01/幕后01-薅羊毛-GPT配音说明-v009.md) · [双语台词](episodes/幕后01/work/v008/dialogue.tsv) · [旁白选段](episodes/幕后01/work/v008/旁白时间表.tsv) | [镜头表 v008](episodes/幕后01/work/v008/引用镜头.tsv) 配 [工程 v008](episodes/幕后01/work/v008/build_v008.py)，136 秒 |
+| 幕后 01《薅羊毛》 | [第三稿](episodes/幕后01/幕后01-薅羊毛-剧本-v003.md) · [补拍提示词](episodes/幕后01/storyboards/v003/补拍提示词.md) · [v009 选音与补拍](episodes/幕后01/work/v009/README.md) · [GPT 配音说明](episodes/幕后01/幕后01-薅羊毛-GPT配音说明-v009.md) · [双语台词](episodes/幕后01/work/v008/dialogue.tsv) · [旁白选段](episodes/幕后01/work/v008/旁白时间表.tsv) | [镜头表 v008](episodes/幕后01/work/v008/引用镜头.tsv) 配 [工程 v008](episodes/幕后01/work/v008/build_v008.py)，136 秒 |
 
 剧本、分镜和成片分别编号。旧稿中的时长是当时的计划，剪辑以审片基准为准。两集使用同一套角色编号。幕后剪辑先看 [手机框](episodes/幕后01/work/v004/render.py) 和 [结尾](episodes/幕后01/work/v005/render.py)。
 

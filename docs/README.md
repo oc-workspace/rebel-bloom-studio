@@ -7,6 +7,7 @@
 | 邀请其他 Agent，首次只读熟悉项目 | [启动 Prompt 与更新办法](agent-onboarding.md) |
 | 我打开的是开发机、镜像还是素材库，文件该写到哪里 | [工作区规范](workspace-layout.md) |
 | 上次停在哪一版，哪些决定要保留，谁接下一步 | [当前交接单](handoff.md) |
+| 幕后 01 采用哪几条试音、怎样接入笑场补拍 | [v009 制作交接](../episodes/幕后01/work/v009/README.md) |
 | 怎样登记和移交并行任务 | [交接模板](handoff-template.md) |
 | 某一天做了什么，哪些测试通过了 | [进度索引](progress/README.md) |
 | 剧本、分镜和剪辑采用哪一版 | [作品索引](../README.md) |

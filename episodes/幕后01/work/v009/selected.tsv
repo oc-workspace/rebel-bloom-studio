@@ -1,0 +1,7 @@
+cue	file	file_start_s	voice_start_s	voice_end_s	limit_s	audition	audition_start_s
+0	C/takes/g0.wav	2.175	2.25	4.984	5.55	C/auditions/01-开场-C.wav	2.05
+5	B/takes/g5.wav	25.675	25.75	28.015	28.20	B/auditions/02-开拍前与同期原声-B.wav	25.50
+26	B/takes/g26.wav	83.125	83.20	86.485	86.70	E/auditions/03-九十九分-E.wav	83.00
+27	E/takes/g27.wav	86.685	86.76	88.842	89.00	E/auditions/03-九十九分-E.wav	83.00
+42	B/takes/g42.wav	126.975	127.05	128.899	129.25	B/auditions/04-等零点-B.wav	126.80
+43	B/takes/g43.wav	129.975	130.05	131.077	131.35	B/auditions/04-等零点-B.wav	126.80
