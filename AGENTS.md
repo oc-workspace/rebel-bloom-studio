@@ -1,5 +1,14 @@
 # Rebel Bloom Studio 协作约定
 
+## 每次任务开始前
+
+每次开始工作室新任务、接班或中断后恢复时，先重新读取规范，再执行任务。同一会话换任务也适用，不等主创提醒，不沿用旧会话摘要。
+
+1. 先核对 oc-workspace/rebel-bloom-studio 远端 main 最新提交，再从该版本读取 AGENTS.md、docs/README.md、docs/workspace-layout.md、docs/publication.md、docs/handoff.md、docs/progress/README.md 及其指向的最新日志。 首次加入还要读 docs/agent-onboarding.md 并遵守首次只读要求。
+2. 通过 GitHub 或在确认仓库身份后运行 `git ls-remote origin refs/heads/main` 获取提交号。使用同一提交的 GitHub 文件或 `git show <提交号>:<相对路径>`，不要把未经核对的本地分支当作最新版本。只读核对不切换分支、不重置、不覆盖改动。
+3. 已获授权的内部 Agent 按工作区规范重新读取当前机器的两份私有配置。核实角色、工作树、任务编号、版本、分工和公开范围。新集制作须再读该集私有交接。没有内部配置按外部协作者模式处理。
+4. 核对成功后直接继续已授权任务，不要求主创重复确认。无法核对时说明已知版本和影响，只暂停依赖缺失信息的步骤。禁止回显私有配置。
+
 **邀请任何新 Agent 加入时，统一使用 [新 Agent 启动 Prompt](docs/agent-onboarding.md) 的 main 最新版。** 首次接手只读了解并报告，等待主创分工。工作区或入组规则有变时同步修订该文档，既有会话需重读才能获得更新。
 
 **接手先读根目录的 [docs/README.md](docs/README.md)。** 项目规范、交接和进度统一在 `docs/` 查询。先按 [工作区规范](docs/workspace-layout.md) 区分开发机、本机镜像 `rebel-bloom-studio` 与同级素材库 `small-video`，再核对 [当前交接单](docs/handoff.md)。交班用 [模板](docs/handoff-template.md)，由整合者更新共享状态。新增长期文档时同步登记文档首页。

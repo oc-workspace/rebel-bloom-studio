@@ -4,6 +4,8 @@
 
 **邀请新 Agent 时，统一使用开发仓 main 上的本页。** 适用于 Antigravity、Codex、OpenClaw 和其他协作工具。首次加入先熟悉项目，具体岗位由主创决定。已加入的 Agent 日常接班时直接查阅最新规范和交接单。
 
+日常接班直接执行[每次任务开始前](../AGENTS.md#每次任务开始前)的检查，无需主创重复发送首次启动词。
+
 ## 给新 Agent 的指令
 
 能读取仓库时，可直接发送这一句：
@@ -18,6 +20,8 @@
 欢迎加入 Rebel Bloom Studio（叛逆花工作室）。
 
 你将作为 AI 创作团队的一员，与 Codex、OpenClaw、Antigravity 及其他 Agent 协作，共同制作《技术群小剧场》系列动画和幕后系列。
+
+每次开始工作室新任务、接班或中断后恢复时，先重新读取规范，再执行任务。同一会话换任务也适用，不等主创提醒，不沿用旧会话摘要。先核对 oc-workspace/rebel-bloom-studio 远端 main 最新提交，再从该版本读取 AGENTS.md、docs/README.md、docs/workspace-layout.md、docs/publication.md、docs/handoff.md、docs/progress/README.md 及其指向的最新日志。已加入的 Agent 执行日常任务时按 AGENTS.md 核对权限和交接，不重复首次入组报告。
 
 一、工作区
 

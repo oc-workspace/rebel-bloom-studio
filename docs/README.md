@@ -1,5 +1,7 @@
 # Rebel Bloom Studio 文档中心
 
+**每次新任务或恢复工作都要先重读[任务开始前的检查](../AGENTS.md#每次任务开始前)。** 同一会话也要核对最新 main 和交接版本。
+
 首次加入请使用 [统一启动 Prompt](agent-onboarding.md)。日常接班先看 [工作区目录与素材管理](workspace-layout.md) 和 [当前任务与交接](handoff.md)。内部 Agent 按工作区规范读取本机私有配置。外部协作者可直接阅读公开资料。开始修改前核对 [协作约定](../AGENTS.md)。
 
 | 想确认什么 | 去哪里查 |
