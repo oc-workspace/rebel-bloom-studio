@@ -6,6 +6,8 @@
 
 《技术群小剧场》的开发仓库。先看 [协作约定](AGENTS.md)、[角色设定](characters/README.md) 和 [进度](docs/progress/README.md)。
 
+**项目协作账号**：[@oWinnieo](https://github.com/oWinnieo)
+
 | 作品 | 协作入口 | 当前审片基准 |
 | --- | --- | --- |
 | EP001《我原来的努力算什么》 | [第十稿](episodes/EP001/EP001-v010.md) · [分镜](episodes/EP001/storyboards/v006/逐镜执行表.md) · [提示词](episodes/EP001/storyboards/v006/提示词总表.md) | [剪辑工程 v018](episodes/EP001/work/bridge18/render.py)，成片 1 分 53 秒 |
