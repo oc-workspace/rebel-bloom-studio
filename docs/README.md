@@ -16,6 +16,7 @@
 | 剧本、分镜和剪辑采用哪一版 | [作品索引](../README.md) |
 | 角色造型、编号和历史版本 | [角色库](../characters/README.md) |
 | 原片存在哪里，如何核对文件 | [素材索引](../assets/catalog.tsv) · [校验工具](../tools/check.mjs) |
+| 工作室内部怎样管理进度、素材、模型与配音，交给 Claude 设计什么 | [本地制作工作台需求与项目背景](studio-workbench-brief.md) |
 | 哪些内容将来可用于网站 | [站点范围](../site/README.md) |
 
 ## 维护规则
